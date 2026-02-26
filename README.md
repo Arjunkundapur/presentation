@@ -1,6 +1,5 @@
 # DeckDrop
 
-[![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Convert any content into Apple Keynote-style HTML presentations — from any AI coding tool.
 
