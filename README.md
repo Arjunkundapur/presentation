@@ -204,5 +204,4 @@ DeckDrop is a **markdown-based AI skill** — a structured set of instructions t
 
 No build step, no npm install, no framework — just a single HTML file.
 
-## License
-[MIT](LICENSE)
+
