@@ -1,0 +1,24 @@
+{
+    "name": "deckdrop",
+    "description": "Convert any content into stunning Apple Keynote-style HTML presentations. Cinematic animations, glassmorphism, ambient effects, and premium design — all in a single self-contained .html file.",
+    "version": "1.0.0",
+    "author": {
+        "name": "arjunkundapur",
+        "email": "arjunkundapur@users.noreply.github.com"
+    },
+    "homepage": "https://github.com/arjunkundapur/deckdrop",
+    "repository": "https://github.com/arjunkundapur/deckdrop",
+    "license": "MIT",
+    "keywords": [
+        "presentation",
+        "keynote",
+        "html",
+        "slides",
+        "design",
+        "apple",
+        "chronicle",
+        "glassmorphism",
+        "animations",
+        "deckdrop"
+    ]
+}

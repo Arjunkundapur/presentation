@@ -1,0 +1,20 @@
+{
+  "name": "deckdrop",
+  "description": "Apple Keynote-style HTML presentation generator for Claude Code",
+  "owner": {
+    "name": "arjunkundapur",
+    "email": "arjunkundapur@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "deckdrop",
+      "description": "Convert any content into stunning Apple Keynote-style HTML presentations with cinematic animations, glassmorphism, and premium design.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "arjunkundapur",
+        "email": "arjunkundapur@users.noreply.github.com"
+      }
+    }
+  ]
+}
